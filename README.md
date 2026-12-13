@@ -1,40 +1,46 @@
-<div align="left">
-
 # Olá, eu sou o Breno 👋
 
-**Engenharia de Software • Desenvolvimento Web & PWA • IA Aplicada**
+**Desenvolvedor Full Stack (Python • JavaScript) com foco em IA aplicada, web e acessibilidade**
+📍 Santarém, PA · 🌎 Aberto a vagas de **estágio ou dev júnior remoto**
 
-Graduando em Engenharia de Software na **ULBRA**, Graduando em Engenharia Física na **UFOPA** e Formado em Ciência e Tecnologia pela **UFOPA** (Santarém, PA), bolsista e monitor no **PET-IEG**. Desenvolvo aplicações web responsivas, arquiteturas *offline-first* e soluções de Inteligência Artificial voltadas para educação, inclusão digital e acessibilidade, unindo engenharia de backend a interfaces limpas e funcionais.
+Graduando em Engenharia de Software (ULBRA) e Engenharia Física (UFOPA), formado em Ciência e Tecnologia pela UFOPA. Sou bolsista do **PET-IEG**, voluntário no **Laboratório de Modelagem Computacional (LabMC)** e desenvolvedor freelancer.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
-[![Portfolio](https://img.shields.io/badge/Portfólio_&_Demos-0D1117?style=for-the-badge&logo=githubpages&logoColor=white)](https://breno-max-lab.github.io)
-[![Email](https://img.shields.io/badge/Contato-0D1117?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU-EMAIL@dominio.com)
+Construo aplicações que resolvem problemas reais da minha região: IA educacional para comunidades ribeirinhas, proteção digital para idosos e sistemas para laboratórios e pequenos negócios.
 
-</div>
-
----
-
-### 🚀 Em Construção & Foco Atual
-
-- 🛡️ **[Escudo Digital 60+](https://github.com/Breno-max-lab/escudo-digital-60)** — Aplicação web progressiva (PWA) focada em segurança e inclusão digital para o público idoso, construída com **FastAPI**, **JavaScript** e suporte *offline*.
-- 🤖 **Assistente Educacional Offline (Yara)** — Protótipo de IA local utilizando **Python**, **LangChain**, **Ollama** e **Streamlit** para apoiar o ensino em comunidades ribeirinhas da Amazônia sem dependência de internet.
-- 🧭 **Navegação Indoor Assistiva** — Pesquisa aplicada combinando **Bluetooth Low Energy (BLE)** e **Teoria dos Grafos** para orientação espacial de pessoas com deficiência visual.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erik-breno)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[SEU-EMAIL])
+[![Currículo](https://img.shields.io/badge/Currículo-0D1117?style=for-the-badge&logo=readthedocs&logoColor=white)]([LINK-DO-CURRICULO-PDF])
 
 ---
 
-### 🛠️ Stack Tecnológica
+## 🚀 Projetos em destaque
 
-| Camada | Tecnologias & Ferramentas |
-| :--- | :--- |
-| **Backend & IA** | ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB) ![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688) ![LangChain](https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=chainlink&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-161B22?style=flat-square&logo=ollama&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-161B22?style=flat-square&logo=streamlit&logoColor=FF4B4B) |
-| **Frontend & Web** | ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![PWA](https://img.shields.io/badge/PWA-161B22?style=flat-square&logo=pwa&logoColor=5A0FC8) |
-| **Ferramentas & UI** | ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) ![GitHub Actions](https://img.shields.io/badge/GitHub_Pages-161B22?style=flat-square&logo=github&logoColor=white) ![Figma](https://img.shields.io/badge/UI_&_Identidade_Visual-161B22?style=flat-square&logo=figma&logoColor=F24E1E) |
+| Projeto | O que é | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| 🛡️ **[Escudo Digital 60+](https://github.com/Breno-max-lab/escudo-digital-60)** | PWA que ensina idosos a reconhecer golpes no celular: simulador de golpes, análise de mensagens e prints com IA e leitura em voz alta. | FastAPI, JavaScript, Gemini API, PWA | [Demo](https://breno-max-lab.github.io/escudo-digital-60/) |
+| 🌿 **[Yara: Assistente IA](https://github.com/Breno-max-lab/Yara-Assistente-IA)** | Assistente educacional para comunidades ribeirinhas com chat por voz, módulo de alfabetização, curadoria de vídeos e painel do professor. | Python, Streamlit, Groq (Llama 3), Whisper, RAG | [Demo]([LINK-DEMO-YARA]) |
+| 🔬 **[Portal LabMC UFOPA](https://github.com/Breno-max-lab/labmc-ufopa-portal)** | Portal institucional com CMS em JSON, agendamento de máquinas e assistente com RAG sobre editais e documentos. | FastAPI, JavaScript, Tailwind, Gemini API | [Demo]([LINK-DEMO-LABMC]) |
+| 🧵 **[Casa dos Tecidos](https://github.com/Breno-max-lab/casa-dos-tecidos)** | Site para loja real (cliente freelance): catálogo, calculadora de metragem, orçamento via WhatsApp e painel do lojista. | HTML, Tailwind, JavaScript | [Site]([LINK-SITE-CASA-DOS-TECIDOS]) |
 
 ---
 
-### 📊 Atividade no GitHub
+## 🔬 Pesquisa
 
-<div align="left">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Breno-max-lab&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Breno-max-lab&layout=compact&langs_count=6&theme=github_dark&hide_border=true&bg_color=0D1117" />
-</div>
+- **IA offline na educação ribeirinha**: apresentada na Jornada Acadêmica da UFOPA e no InterPET 2026.
+- **Navegação indoor assistiva**: TCC usando Bluetooth Low Energy (BLE) e teoria dos grafos para orientar pessoas com deficiência visual.
+
+---
+
+## 🛠️ Tecnologias
+
+**Linguagens:** Python · JavaScript · C · C#
+**Backend:** FastAPI · Node.js · PostgreSQL
+**Frontend:** React · HTML/CSS · Tailwind · PWA
+**IA:** APIs de LLM (Gemini, Groq) · RAG · Whisper (voz para texto) · TTS
+**Ferramentas:** Git · GitHub Pages · Streamlit · Render · n8n
+
+---
+
+## 🎓 Também ensino
+
+Ministrei minicursos no PET-IEG (LaTeX, Análise de Dados com IA, Arduino, Agentes de IA, automação com n8n) e fui monitor de Cálculo I e II, Física I e II e Programação.
