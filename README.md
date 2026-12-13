@@ -1,6 +1,6 @@
 # Olá, eu sou o Breno 👋
 
-**Desenvolvedor Full Stack (Python • JavaScript) com foco em IA aplicada, web e acessibilidade**
+**Desenvolvedor Full Stack (Python • JavaScript) com foco em IA aplicada, web e acessibilidade**  
 📍 Santarém, PA · 🌎 Aberto a vagas de **estágio ou dev júnior remoto**
 
 Graduando em Engenharia de Software (ULBRA) e Engenharia Física (UFOPA), formado em Ciência e Tecnologia pela UFOPA. Sou bolsista do **PET-IEG**, voluntário no **Laboratório de Modelagem Computacional (LabMC)** e desenvolvedor freelancer.
@@ -31,11 +31,11 @@ Construo aplicações que resolvem problemas reais da minha região: IA educacio
 
 ## 🛠️ Tecnologias
 
-**Linguagens:** Python · JavaScript · C · C#
-**Backend:** FastAPI · Node.js · PostgreSQL
-**Frontend:** React · HTML/CSS · Tailwind · PWA
-**IA:** APIs de LLM (Gemini, Groq) · RAG · Whisper (voz para texto) · TTS
-**Ferramentas:** Git · GitHub Pages · Streamlit · Render · n8n
+- **Linguagens:** Python · JavaScript · C · C#
+- **Backend:** FastAPI · Node.js · PostgreSQL
+- **Frontend:** React · HTML/CSS · Tailwind · PWA
+- **IA:** APIs de LLM (Gemini, Groq) · RAG · Whisper (voz para texto) · TTS
+- **Ferramentas:** Git · GitHub Pages · Streamlit · Render · n8n
 
 ---
 
