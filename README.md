@@ -15,10 +15,10 @@ Construo aplicações que resolvem problemas reais da minha região: IA educacio
 
 | Projeto | O que é | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| 🛡️ **[Escudo Digital 60+](https://github.com/Breno-max-lab/escudo-digital-60)** | PWA que ensina idosos a reconhecer golpes no celular: simulador de golpes, análise de mensagens e prints com IA e leitura em voz alta. | FastAPI, JavaScript, Gemini API, PWA | [Demo](https://breno-max-lab.github.io/escudo-digital-60/) |
-| 🌿 **[Yara: Assistente IA](https://github.com/Breno-max-lab/Yara-Assistente-IA)** | Assistente educacional para comunidades ribeirinhas com chat por voz, módulo de alfabetização, curadoria de vídeos e painel do professor. | Python, Streamlit, Groq (Llama 3), Whisper, RAG | — |
-| 🔬 **[Portal LabMC UFOPA](https://github.com/Breno-max-lab/labmc-ufopa-portal)** | Portal institucional com CMS em JSON, agendamento de máquinas e assistente com RAG sobre editais e documentos. | FastAPI, JavaScript, Tailwind, Gemini API | — |
-| 🧵 **[Casa dos Tecidos](https://github.com/Breno-max-lab/casa-dos-tecidos)** | Site para loja real (cliente freelance): catálogo, calculadora de metragem, orçamento via WhatsApp e painel do lojista. | HTML, Tailwind, JavaScript | — |
+| 🛡️ **[Escudo Digital 60+](https://github.com/erik-breno/escudo-digital-60)** | PWA que ensina idosos a reconhecer golpes no celular: simulador de golpes, análise de mensagens e prints com IA e leitura em voz alta. | FastAPI, JavaScript, Gemini API, PWA | [Demo](https://erik-breno.github.io/escudo-digital-60/) |
+| 🌿 **[Yara: Assistente IA](https://github.com/erik-breno/Yara-Assistente-IA)** | Assistente educacional para comunidades ribeirinhas com chat por voz, módulo de alfabetização, curadoria de vídeos e painel do professor. | Python, Streamlit, Groq (Llama 3), Whisper, RAG | — |
+| 🔬 **[Portal LabMC UFOPA](https://github.com/erik-breno/labmc-ufopa-portal)** | Portal institucional com CMS em JSON, agendamento de máquinas e assistente com RAG sobre editais e documentos. | FastAPI, JavaScript, Tailwind, Gemini API | — |
+| 🧵 **[Casa dos Tecidos](https://github.com/erik-breno/casa-dos-tecidos)** | Site para loja real (cliente freelance): catálogo, calculadora de metragem, orçamento via WhatsApp e painel do lojista. | HTML, Tailwind, JavaScript | — |
 
 ---
 
