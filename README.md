@@ -34,9 +34,9 @@ PWA que ensina idosos a reconhecer golpes no celular: simulador com 16 golpes re
 
 <a href="https://github.com/erik-breno/Yara-Assistente-IA"><img src="https://raw.githubusercontent.com/erik-breno/Yara-Assistente-IA/main/docs/img/yara-chat.jpg" alt="Tela de conversa da Yara" /></a>
 
-Assistente educacional por voz para comunidades ribeirinhas: alfabetização lúdica, vídeos com tutora, RAG híbrido com citação de fontes e área do professor com login.
+Assistente educacional por voz para comunidades ribeirinhas, com **versão que funciona sem internet**: alfabetização lúdica, vídeos com tutora, RAG híbrido com citação de fontes e área do professor.
 
-`Python` `Streamlit` `Groq` `Whisper` `Supabase`
+`Python` `Streamlit` `Ollama` `Whisper` `Groq` `Supabase`
 
 [Código](https://github.com/erik-breno/Yara-Assistente-IA)
 
@@ -88,7 +88,7 @@ Site para uma loja real (freelance): catálogo, calculadora de metragem, orçame
 - **Linguagens:** Python · JavaScript · C · C#
 - **Backend:** FastAPI · Node.js · PostgreSQL · Supabase
 - **Frontend:** React · HTML/CSS · Tailwind · PWA (offline-first)
-- **IA:** APIs de LLM (Gemini, Groq) · RAG híbrido (BM25 + embeddings) · Whisper · TTS
+- **IA:** APIs de LLM (Gemini, Groq) · modelos locais (Ollama, Whisper, Vosk, Piper) · RAG híbrido (BM25 + embeddings)
 - **Qualidade:** pytest · Playwright · axe-core (acessibilidade) · ruff · GitHub Actions · Dependabot
 - **Deploy e ferramentas:** Git · GitHub Pages · Render · Streamlit · n8n
 
