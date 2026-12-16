@@ -113,7 +113,8 @@
         "PWA",
         "FastAPI",
         "Gemini"
-      ]
+      ],
+      "demo": "https://erik-breno.github.io/escudo-digital-60/"
     },
     {
       "name": "Yara-Assistente-IA",
@@ -125,7 +126,8 @@
         "Ollama",
         "RAG",
         "Whisper"
-      ]
+      ],
+      "demo": "https://yara-assistente.onrender.com"
     },
     {
       "name": "labmc-ufopa-portal",
@@ -137,7 +139,8 @@
         "FastAPI",
         "Three.js",
         "pytest"
-      ]
+      ],
+      "demo": "https://labmc-ufopa-portal.onrender.com/"
     },
     {
       "name": "casa-dos-tecidos",
@@ -149,7 +152,8 @@
         "Freelance",
         "Supabase",
         "Tailwind"
-      ]
+      ],
+      "demo": "https://casa-dos-tecidos.onrender.com/"
     }
   ],
   "links": [
@@ -170,9 +174,9 @@
       "icon": "github"
     },
     {
-      "name": "Escudo 60+",
-      "url": "https://erik-breno.github.io/escudo-digital-60/",
-      "icon": "googlechrome"
+      "name": "E-mail",
+      "url": "mailto:caldeiraerik4@gmail.com",
+      "icon": "gmail"
     }
   ],
   "colors": {

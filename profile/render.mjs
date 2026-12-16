@@ -581,6 +581,10 @@ for (let i = 0; i < config.projects.length; i += 2) {
   );
   lines.push('');
 }
+const demos = config.projects.filter((p) => p.demo);
+if (demos.length) {
+  lines.push(`<p align="center">▶️ <b>Demos ao vivo:</b> ${demos.map((p) => `<a href="${p.demo}">${esc(p.title)}</a>`).join(' · ')}</p>`, '');
+}
 lines.push(
   config.links
     .map((l) => linked(l.url, pic(`link-${l.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, l.name, '23%')))
