@@ -26,8 +26,8 @@
       "date": "2026"
     },
     {
-      "message": "ship(labmc): portal do Laboratório de Modelagem Computacional",
-      "date": "nov 2026"
+      "message": "ship(labmc): portal com cenas 3D e simulador de escoamento",
+      "date": "dez 2026"
     },
     {
       "message": "init: bolsista PET-IEG, monitor e freelancer em Santarém",
@@ -131,11 +131,11 @@
       "name": "labmc-ufopa-portal",
       "title": "Portal LabMC",
       "url": "https://github.com/erik-breno/labmc-ufopa-portal",
-      "description": "Portal do laboratório da UFOPA com agendamento e assistente com RAG.",
+      "description": "Portal do laboratório da UFOPA com cenas 3D, simulador de escoamento e reservas.",
       "language": "Python",
       "tags": [
         "FastAPI",
-        "Tailwind",
+        "Three.js",
         "pytest"
       ]
     },
@@ -158,6 +158,11 @@
       "url": "https://www.linkedin.com/in/erik-breno",
       "icon": null,
       "fallback": "linkedin"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/breno.branches/",
+      "icon": "instagram"
     },
     {
       "name": "GitHub",
