@@ -3,7 +3,7 @@
 // Os SVGs são carregados como imagem: só CSS (keyframes), sem JavaScript nem arquivos externos.
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
@@ -548,6 +548,10 @@ for (const theme of THEMES) {
   for (const l of config.links) await add(`link-${l.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, linkButton(theme, l));
   await add('footer', footer(theme));
 }
+
+// apaga cartões que não são mais gerados (ex.: um link removido do config.json)
+const keep = new Set(files.flatMap((n) => [`${n}-light.svg`, `${n}-dark.svg`]));
+for (const f of await readdir(cardsDir)) if (f.endsWith('.svg') && !keep.has(f)) await rm(join(cardsDir, f));
 
 // ---------- README ----------
 const pic = (name, alt, width) =>
