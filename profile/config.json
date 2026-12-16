@@ -6,32 +6,101 @@
   "status": "Aberto a estágio e dev júnior remoto",
   "photo": {
     "file": "avatar.jpg",
-    "crop": { "left": 0.27, "top": 0.02, "size": 0.47 }
+    "crop": {
+      "left": 0.27,
+      "top": 0.02,
+      "size": 0.47
+    }
   },
   "about": [
-    { "message": "feat(yara): versão offline com Ollama, Whisper e Piper", "date": "dez 2026" },
-    { "message": "test(escudo): E2E e acessibilidade com Playwright e axe-core", "date": "dez 2026" },
-    { "message": "talk: IA offline na educação ribeirinha no InterPET 2026", "date": "2026" },
-    { "message": "ship(labmc): portal do Laboratório de Modelagem Computacional", "date": "nov 2026" },
-    { "message": "init: bolsista PET-IEG, monitor e freelancer em Santarém", "date": "set 2024" }
+    {
+      "message": "feat(yara): versão offline com Ollama, Whisper e Piper",
+      "date": "dez 2026"
+    },
+    {
+      "message": "test(escudo): E2E e acessibilidade com Playwright e axe-core",
+      "date": "dez 2026"
+    },
+    {
+      "message": "talk: IA offline na educação ribeirinha no InterPET 2026",
+      "date": "2026"
+    },
+    {
+      "message": "ship(labmc): portal do Laboratório de Modelagem Computacional",
+      "date": "nov 2026"
+    },
+    {
+      "message": "init: bolsista PET-IEG, monitor e freelancer em Santarém",
+      "date": "set 2024"
+    }
   ],
   "stack": [
-    { "name": "Python", "icon": "python" },
-    { "name": "JavaScript", "icon": "javascript" },
-    { "name": "C", "icon": "c" },
-    { "name": "C#", "icon": null, "fallback": "hash" },
-    { "name": "React", "icon": "react" },
-    { "name": "Node.js", "icon": "nodedotjs" },
-    { "name": "FastAPI", "icon": "fastapi" },
-    { "name": "PostgreSQL", "icon": "postgresql" },
-    { "name": "Supabase", "icon": "supabase" },
-    { "name": "Tailwind", "icon": "tailwindcss" },
-    { "name": "Streamlit", "icon": "streamlit" },
-    { "name": "Ollama", "icon": "ollama" },
-    { "name": "pytest", "icon": "pytest" },
-    { "name": "Playwright", "icon": null, "fallback": "play" },
-    { "name": "Actions", "icon": "githubactions" },
-    { "name": "Git", "icon": "git" }
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "C",
+      "icon": "c"
+    },
+    {
+      "name": "C#",
+      "icon": null,
+      "fallback": "hash"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "Supabase",
+      "icon": "supabase"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Streamlit",
+      "icon": "streamlit"
+    },
+    {
+      "name": "Ollama",
+      "icon": "ollama"
+    },
+    {
+      "name": "pytest",
+      "icon": "pytest"
+    },
+    {
+      "name": "Playwright",
+      "icon": null,
+      "fallback": "play"
+    },
+    {
+      "name": "Actions",
+      "icon": "githubactions"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    }
   ],
   "projects": [
     {
@@ -40,7 +109,11 @@
       "url": "https://github.com/erik-breno/escudo-digital-60",
       "description": "PWA que ensina idosos a reconhecer golpes no celular, com IA e modo offline.",
       "language": "JavaScript",
-      "tags": ["PWA", "FastAPI", "Gemini"]
+      "tags": [
+        "PWA",
+        "FastAPI",
+        "Gemini"
+      ]
     },
     {
       "name": "Yara-Assistente-IA",
@@ -48,7 +121,11 @@
       "url": "https://github.com/erik-breno/Yara-Assistente-IA",
       "description": "Assistente educacional por voz para ribeirinhos, que funciona sem internet.",
       "language": "Python",
-      "tags": ["Ollama", "RAG", "Whisper"]
+      "tags": [
+        "Ollama",
+        "RAG",
+        "Whisper"
+      ]
     },
     {
       "name": "labmc-ufopa-portal",
@@ -56,7 +133,11 @@
       "url": "https://github.com/erik-breno/labmc-ufopa-portal",
       "description": "Portal do laboratório da UFOPA com agendamento e assistente com RAG.",
       "language": "Python",
-      "tags": ["FastAPI", "Tailwind", "pytest"]
+      "tags": [
+        "FastAPI",
+        "Tailwind",
+        "pytest"
+      ]
     },
     {
       "name": "casa-dos-tecidos",
@@ -64,22 +145,57 @@
       "url": "https://github.com/erik-breno/casa-dos-tecidos",
       "description": "Site e catálogo de uma loja real, com orçamento pelo WhatsApp.",
       "language": "HTML",
-      "tags": ["Freelance", "Supabase", "Tailwind"]
+      "tags": [
+        "Freelance",
+        "Supabase",
+        "Tailwind"
+      ]
     }
   ],
   "links": [
-    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/erik-breno", "icon": null, "fallback": "linkedin" },
-    { "name": "GitHub", "url": "https://github.com/erik-breno", "icon": "github" },
-    { "name": "Escudo 60+", "url": "https://erik-breno.github.io/escudo-digital-60/", "icon": "googlechrome" }
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/erik-breno",
+      "icon": null,
+      "fallback": "linkedin"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/erik-breno",
+      "icon": "github"
+    },
+    {
+      "name": "Escudo 60+",
+      "url": "https://erik-breno.github.io/escudo-digital-60/",
+      "icon": "googlechrome"
+    }
   ],
   "colors": {
     "light": {
-      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+      "card": "#F3F7FC",
+      "border": "#D3DFEE",
+      "text": "#0B1A2E",
+      "muted": "#5A6B82",
+      "squares": [
+        "#E1E9F3",
+        "#B9D2F2",
+        "#7FAEEB",
+        "#1F6FEB",
+        "#0B3F91"
+      ]
     },
     "dark": {
-      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+      "card": "#0A0F1A",
+      "border": "#1A2537",
+      "text": "#EEF4FB",
+      "muted": "#8B9BB3",
+      "squares": [
+        "#101A2B",
+        "#0D2E5C",
+        "#134A94",
+        "#1F6FEB",
+        "#58A6FF"
+      ]
     }
   }
 }
