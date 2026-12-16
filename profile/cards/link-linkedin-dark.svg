@@ -5,7 +5,7 @@
 @keyframes bt{0%,70%{transform:scale(1)}78%{transform:scale(1.25)}86%,100%{transform:scale(1)}}.bt{animation:bt 6s infinite both}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.intro{display:none}}
 </style>
-<rect x="0.5" y="0.5" width="289" height="79" rx="14" fill="#140A0B" stroke="#2E1A1C"/>
-<rect fill="none" stroke="#FBF3EC" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" x="32.7" y="26.7" width="26.7" height="26.7" rx="4"/><path fill="none" stroke="#FBF3EC" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M40,38L40,46.7M40,33.3L40,33.6M45.3,46.7L45.3,38M45.3,42C45.3,38.7 52,37.3 52,42L52,46.7"/><text x="80" y="47" class="t b" font-size="20" fill="#FBF3EC">LinkedIn</text><rect class="sq bt" x="246" y="30" width="20" height="20" rx="5" fill="#E1141A"/>
+<rect x="0.5" y="0.5" width="289" height="79" rx="14" fill="#0A0F1A" stroke="#1A2537"/>
+<rect fill="none" stroke="#EEF4FB" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" x="32.7" y="26.7" width="26.7" height="26.7" rx="4"/><path fill="none" stroke="#EEF4FB" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M40,38L40,46.7M40,33.3L40,33.6M45.3,46.7L45.3,38M45.3,42C45.3,38.7 52,37.3 52,42L52,46.7"/><text x="80" y="47" class="t b" font-size="20" fill="#EEF4FB">LinkedIn</text><rect class="sq bt" x="246" y="30" width="20" height="20" rx="5" fill="#1F6FEB"/>
 
 </svg>

@@ -5,8 +5,8 @@
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.intro{display:none}}
 </style>
-<rect x="0.5" y="0.5" width="1279" height="89" rx="14" fill="#140A0B" stroke="#2E1A1C"/>
-<text x="40" y="56" class="t b" font-size="22" fill="#FBF3EC"><tspan fill="#E1141A">$</tspan> ls ~/projetos</text>
-<text x="1240" y="56" text-anchor="end" class="t" font-size="16" fill="#A98F8B">clique em um cartão para abrir o repositório</text>
+<rect x="0.5" y="0.5" width="1279" height="89" rx="14" fill="#0A0F1A" stroke="#1A2537"/>
+<text x="40" y="56" class="t b" font-size="22" fill="#EEF4FB"><tspan fill="#1F6FEB">$</tspan> ls ~/projetos</text>
+<text x="1240" y="56" text-anchor="end" class="t" font-size="16" fill="#8B9BB3">clique em um cartão para abrir o repositório</text>
 
 </svg>
