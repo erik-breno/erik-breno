@@ -1,86 +1,21 @@
-<img src="assets/banner.jpg" alt="Erik Breno: Desenvolvedor Full Stack, Python e JavaScript, IA aplicada. Santarém, PA. Aberto a estágio e dev júnior remoto." width="100%" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="BRENO: Dev Full Stack · Python &amp; JavaScript · IA aplicada. Santarém, PA, Brasil. Aberto a estágio e dev júnior remoto."></picture>
 
-## Olá, eu sou o Breno 👋
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="Sobre mim, como git log: feat(yara): versão offline com Ollama, Whisper e Piper (dez 2026); test(escudo): E2E e acessibilidade com Playwright e axe-core (dez 2026); talk: IA offline na educação ribeirinha no InterPET 2026 (2026); ship(labmc): portal do Laboratório de Modelagem Computacional (nov 2026); init: bolsista PET-IEG, monitor e freelancer em Santarém (set 2024)"></picture>
 
-Graduando em Engenharia de Software (ULBRA) e Engenharia Física (UFOPA), formado em Ciência e Tecnologia pela UFOPA. Sou bolsista do **PET-IEG**, voluntário no **Laboratório de Modelagem Computacional (LabMC)** e desenvolvedor freelancer.
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tecnologias: Python, JavaScript, C, C#, React, Node.js, FastAPI, PostgreSQL, Supabase, Tailwind, Streamlit, Ollama, pytest, Playwright, Actions, Git"></picture>
 
-Construo aplicações que resolvem problemas reais da minha região: IA educacional para comunidades ribeirinhas, proteção digital para idosos e sistemas para laboratórios e pequenos negócios. Todos os projetos abaixo estão em uso ou em teste com pessoas reais.
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Estatísticas: 240 commits, 12 PRs, 6 issues, 4 estrelas, 5 repositórios"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Linguagens mais usadas nos repositórios públicos"></picture>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erik-breno)
-[![Escudo Digital 60+](https://img.shields.io/badge/Ver_projeto_principal-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://erik-breno.github.io/escudo-digital-60/)
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="1307 contribuições no último ano; maior sequência de 10 dias"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projetos"></picture>
 
-## 🚀 Projetos em destaque
+<a href="https://github.com/erik-breno/escudo-digital-60"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-escudo-digital-60-dark.svg"><img src="profile/cards/project-escudo-digital-60-light.svg" width="49%" alt="Escudo Digital 60+: PWA que ensina idosos a reconhecer golpes no celular, com IA e modo offline."></picture></a> <a href="https://github.com/erik-breno/Yara-Assistente-IA"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-yara-assistente-ia-dark.svg"><img src="profile/cards/project-yara-assistente-ia-light.svg" width="49%" alt="Yara: Assistente educacional por voz para ribeirinhos, que funciona sem internet."></picture></a>
 
-### 🛡️ [Escudo Digital 60+](https://github.com/erik-breno/escudo-digital-60)
+<a href="https://github.com/erik-breno/labmc-ufopa-portal"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-labmc-ufopa-portal-dark.svg"><img src="profile/cards/project-labmc-ufopa-portal-light.svg" width="49%" alt="Portal LabMC: Portal do laboratório da UFOPA com agendamento e assistente com RAG."></picture></a> <a href="https://github.com/erik-breno/casa-dos-tecidos"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-casa-dos-tecidos-dark.svg"><img src="profile/cards/project-casa-dos-tecidos-light.svg" width="49%" alt="Casa dos Tecidos: Site e catálogo de uma loja real, com orçamento pelo WhatsApp."></picture></a>
 
-<a href="https://github.com/erik-breno/escudo-digital-60"><img src="assets/card-escudo.jpg" alt="Telas do Escudo Digital 60+: início, simulador de golpes e detetive de mensagens" width="100%" /></a>
+<a href="https://www.linkedin.com/in/erik-breno"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a> <a href="https://github.com/erik-breno"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a> <a href="https://erik-breno.github.io/escudo-digital-60/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-escudo-60--dark.svg"><img src="profile/cards/link-escudo-60--light.svg" width="23%" alt="Escudo 60+"></picture></a>
 
-PWA que ensina idosos a reconhecer golpes no celular: simulador com 16 golpes reais, análise de mensagens e prints com IA (com dados pessoais mascarados), funcionamento offline e oficinas com pesquisa de usabilidade. Tem testes de ponta a ponta e verificação automática de acessibilidade.
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: Everything up-to-date"></picture>
 
-`FastAPI` `JavaScript` `Gemini` `Supabase` `Playwright` `PWA`
-
-**[▶️ Abrir o app](https://erik-breno.github.io/escudo-digital-60/)** · [Código](https://github.com/erik-breno/escudo-digital-60)
-
-<br />
-
-### 🌿 [Yara: Assistente IA](https://github.com/erik-breno/Yara-Assistente-IA)
-
-<a href="https://github.com/erik-breno/Yara-Assistente-IA"><img src="assets/card-yara.jpg" alt="Conversa com a Yara em modo offline, com respostas que citam as fontes" width="100%" /></a>
-
-Assistente educacional por voz para comunidades ribeirinhas, com **versão que funciona sem internet** (Ollama, Whisper, Vosk e Piper no próprio aparelho). Responde citando as fontes, tem alfabetização lúdica, vídeos com tutora e área do professor. Em saúde, só usa respostas revisadas, porque nos testes os modelos pequenos inventaram orientações perigosas.
-
-`Python` `Streamlit` `Ollama` `Whisper` `Groq` `Supabase` `RAG`
-
-[Código](https://github.com/erik-breno/Yara-Assistente-IA)
-
-<br />
-
-### 🔬 [Portal LabMC UFOPA](https://github.com/erik-breno/labmc-ufopa-portal)
-
-<a href="https://github.com/erik-breno/labmc-ufopa-portal"><img src="assets/card-labmc.jpg" alt="Página inicial do portal do Laboratório de Modelagem Computacional" width="100%" /></a>
-
-Portal do Laboratório de Modelagem Computacional da UFOPA: conteúdo editável pela coordenação, agendamento de máquinas e do espaço e assistente com RAG sobre os editais.
-
-`FastAPI` `Tailwind` `Gemini` `pytest`
-
-**[▶️ Abrir o portal](https://labmc-ufopa-portal.onrender.com/)** · [Código](https://github.com/erik-breno/labmc-ufopa-portal)
-
-<br />
-
-### 🧵 [Casa dos Tecidos](https://github.com/erik-breno/casa-dos-tecidos)
-
-<a href="https://github.com/erik-breno/casa-dos-tecidos"><img src="assets/card-casa.jpg" alt="Página inicial do site da Casa dos Tecidos" width="100%" /></a>
-
-Site para uma loja real (freelance): catálogo, calculadora de metragem, orçamento pelo WhatsApp e painel do lojista com Supabase.
-
-`HTML` `Tailwind` `JavaScript` `Supabase`
-
-**[▶️ Ver o site](https://casa-dos-tecidos.onrender.com/)** · [Código](https://github.com/erik-breno/casa-dos-tecidos)
-
-> Os sites no Render usam o plano gratuito: se ficaram parados, a primeira abertura pode levar até 1 minuto.
-
----
-
-## 🔬 Pesquisa
-
-- **IA offline na educação ribeirinha:** apresentada na Jornada Acadêmica da UFOPA e no InterPET 2026.
-- **Navegação indoor assistiva:** TCC usando Bluetooth Low Energy (BLE) e teoria dos grafos para orientar pessoas com deficiência visual.
-
----
-
-## 🛠️ Tecnologias
-
-- **Linguagens:** Python · JavaScript · C · C#
-- **Backend:** FastAPI · Node.js · PostgreSQL · Supabase
-- **Frontend:** React · HTML/CSS · Tailwind · PWA (offline-first)
-- **IA:** APIs de LLM (Gemini, Groq) · modelos locais (Ollama, Whisper, Vosk, Piper) · RAG híbrido (BM25 + embeddings)
-- **Qualidade:** pytest · Playwright · axe-core (acessibilidade) · ruff · GitHub Actions · Dependabot
-- **Deploy e ferramentas:** Git · GitHub Pages · Render · Streamlit · n8n
-
----
-
-## 🎓 Também ensino
-
-Ministrei minicursos no PET-IEG (LaTeX, Análise de Dados com IA, Arduino, Agentes de IA, automação com n8n) e fui monitor de Cálculo I e II, Física I e II e Programação.
+<sub>Cartões gerados por <code>profile/render.mjs</code> e atualizados todo dia pelo GitHub Actions. Ideia do guia "Github Readme" (Notion).</sub>
