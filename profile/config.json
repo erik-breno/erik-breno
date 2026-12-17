@@ -1,9 +1,10 @@
 {
+  "lang": "en",
   "username": "erik-breno",
   "headerName": "BRENO",
-  "role": "Dev Full Stack · Python & JavaScript · IA aplicada",
-  "location": "Santarém, PA, Brasil",
-  "status": "Aberto a estágio e dev júnior remoto",
+  "role": "Full Stack Developer · Python & JavaScript · Applied AI",
+  "location": "Santarém, Pará, Brazil",
+  "status": "Open to remote internships and junior roles",
   "photo": {
     "file": "avatar.jpg",
     "crop": {
@@ -14,24 +15,24 @@
   },
   "about": [
     {
-      "message": "feat(yara): versão offline com Ollama, Whisper e Piper",
-      "date": "dez 2026"
+      "message": "feat(yara): offline mode with Ollama, Whisper and Piper",
+      "date": "Dec 2026"
     },
     {
-      "message": "test(escudo): E2E e acessibilidade com Playwright e axe-core",
-      "date": "dez 2026"
+      "message": "test(escudo): E2E and accessibility checks with Playwright",
+      "date": "Dec 2026"
     },
     {
-      "message": "talk: IA offline na educação ribeirinha no InterPET 2026",
+      "message": "talk: offline AI for riverside education at InterPET 2026",
       "date": "2026"
     },
     {
-      "message": "ship(labmc): portal com cenas 3D e simulador de escoamento",
-      "date": "dez 2026"
+      "message": "ship(labmc): lab portal with 3D scenes and a flow simulator",
+      "date": "Dec 2026"
     },
     {
-      "message": "init: bolsista PET-IEG, monitor e freelancer em Santarém",
-      "date": "set 2024"
+      "message": "init: PET-IEG fellow, teaching assistant and freelancer",
+      "date": "Sep 2024"
     }
   ],
   "stack": [
@@ -107,7 +108,7 @@
       "name": "escudo-digital-60",
       "title": "Escudo Digital 60+",
       "url": "https://github.com/erik-breno/escudo-digital-60",
-      "description": "PWA que ensina idosos a reconhecer golpes no celular, com IA e modo offline.",
+      "description": "PWA that teaches older adults to spot phone scams, with AI and offline mode.",
       "language": "JavaScript",
       "tags": [
         "PWA",
@@ -120,7 +121,7 @@
       "name": "Yara-Assistente-IA",
       "title": "Yara",
       "url": "https://github.com/erik-breno/Yara-Assistente-IA",
-      "description": "Assistente educacional por voz para ribeirinhos, que funciona sem internet.",
+      "description": "Voice-first learning assistant for Amazon riverside communities that works offline.",
       "language": "Python",
       "tags": [
         "Ollama",
@@ -131,9 +132,9 @@
     },
     {
       "name": "labmc-ufopa-portal",
-      "title": "Portal LabMC",
+      "title": "LabMC Portal",
       "url": "https://github.com/erik-breno/labmc-ufopa-portal",
-      "description": "Portal do laboratório da UFOPA com cenas 3D, simulador de escoamento e reservas.",
+      "description": "University lab portal with 3D scenes, a fluid flow simulator and bookings.",
       "language": "Python",
       "tags": [
         "FastAPI",
@@ -146,7 +147,7 @@
       "name": "casa-dos-tecidos",
       "title": "Casa dos Tecidos",
       "url": "https://github.com/erik-breno/casa-dos-tecidos",
-      "description": "Site e catálogo de uma loja real, com orçamento pelo WhatsApp.",
+      "description": "Website and catalog for a real fabric store, with WhatsApp quotes.",
       "language": "HTML",
       "tags": [
         "Freelance",
@@ -174,7 +175,7 @@
       "icon": "github"
     },
     {
-      "name": "E-mail",
+      "name": "Email",
       "url": "mailto:caldeiraerik4@gmail.com",
       "icon": "gmail"
     }
@@ -206,5 +207,6 @@
         "#58A6FF"
       ]
     }
-  }
+  },
+  "summary": "🇧🇷 **Em português:** sou desenvolvedor full stack em Santarém (PA), graduando em Engenharia de Software e Engenharia Física e bolsista do PET-IEG/UFOPA. Construo projetos com impacto real na Amazônia: IA offline para comunidades ribeirinhas, proteção contra golpes para idosos e sistemas para laboratórios e pequenos negócios. Busco estágio ou vaga júnior remota."
 }
